@@ -8,4 +8,4 @@
 1. Log on using the Active Directory administrator account.
 1. Reboot.
 
-# 
+# [Go to the next step](https://github.com/RHeijmann/Avorix-Domain-Controller/wiki/Installation:-3.-Settings-the-right-permissions-on-the-%22users%22-share)
