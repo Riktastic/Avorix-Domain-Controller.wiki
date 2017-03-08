@@ -17,3 +17,5 @@
 1. A Raspberry Pi with Raspbian Lite, other computers with a Debian Jessie based operating system might work but these installations are not supported by the developers of this project.
 1. A client computer with Windows Vista/Win7/8/8.1/10 or Windows Server 2008/2008 R2/2012/2012 R2.
 1. A decent network with Internet access.
+
+[Configuring the Raspberry Pi](https://github.com/RHeijmann/Avorix-Domain-Controller/wiki/Installation:-1.-Configuring-the-Raspberry-Pi)
