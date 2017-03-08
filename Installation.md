@@ -18,4 +18,4 @@
 1. A client computer with Windows Vista/Win7/8/8.1/10 or Windows Server 2008/2008 R2/2012/2012 R2.
 1. A decent network with Internet access.
 
-[Go to the next step](https://github.com/RHeijmann/Avorix-Domain-Controller/wiki/Installation:-1.-Configuring-the-Raspberry-Pi)
+#[Go to the next step](https://github.com/RHeijmann/Avorix-Domain-Controller/wiki/Installation:-1.-Configuring-the-Raspberry-Pi)
